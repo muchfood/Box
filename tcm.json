@@ -1,0 +1,47 @@
+{
+  "sites": [
+    {
+      "key": "tcm_home",
+      "name": "📚中医学习中心",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "haowan",
+      "name": "👨‍⚕️郝万山｜伤寒论",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 1
+    },
+    {
+      "key": "jingfang",
+      "name": "📖经方体系",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 1
+    },
+    {
+      "key": "neijing",
+      "name": "📜黄帝内经",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 1
+    },
+    {
+      "key": "zhenjiu",
+      "name": "📍针灸学习",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 1
+    },
+    {
+      "key": "yaoxue",
+      "name": "🌿中药学",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 1
+    }
+  ]
+}
